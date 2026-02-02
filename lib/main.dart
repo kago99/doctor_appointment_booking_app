@@ -1,5 +1,5 @@
 import 'package:doctor_appointment_booking_app/database/hive_setup.dart';
-import 'package:doctor_appointment_booking_app/l10n/app_localizations.dart';
+import 'package:flutter_gen/gen_l10n/app_localizations.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:provider/provider.dart';
@@ -28,7 +28,7 @@ class MyApp extends StatelessWidget {
       child: Consumer<LanguageProvider>(
         builder: (context, languageProvider, child) {
           return MaterialApp(
-            title: 'Doctor Booking App',
+            title: 'Doctor Appointment Booking App',
             locale: languageProvider.locale,
             localizationsDelegates: const [
               AppLocalizations.delegate,
